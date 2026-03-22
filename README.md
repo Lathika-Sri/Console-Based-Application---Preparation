@@ -1,1 +1,1 @@
-This Repo contains multiple console based application files using java and OOP concepts
+This repository contains multiple console-based Java applications utilizing OOP concepts
